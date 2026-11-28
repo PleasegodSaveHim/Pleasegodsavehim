@@ -1,6 +1,5 @@
 
 
 <p align="center">
-<br> <img width="736" height="736" alt="763149099401812916" src="https://github.com/user-attachments/assets/efd025d5-39af-4555-8b81-b8471949266a" /><br> 
-                           <p align="center">
-                              <h1 align="center">𝕯𝖔 𝖞𝖔𝖚 𝕭𝖊𝖑𝖎𝖊𝖛𝖊 𝖎𝖓 𝖙𝖍𝖊 𝖑𝖔𝖛𝖊 𝖋𝖗𝖔𝖒 𝖙𝖍𝖊 𝖋𝖎𝖗𝖘𝖙 𝖘𝖎𝖌𝖍 ?</h1><br><br> <h1 align="center">𝖉𝖔 𝖞𝖔𝖚 𝖇𝖊𝖑𝖎𝖊𝖛𝖊 𝖔𝖓 𝖙𝖍𝖊 𝕱𝖆𝖙𝖊 ?</h1>  
+<br>  <h1 align="center">𝐓𝐡𝐞𝐧 𝐈 𝐓𝐨𝐥𝐝 𝐓𝐡𝐞𝐦</h1><br><br> <h1 align="center">𝐌𝐲 𝐁𝐟 𝐏𝐫𝐞𝐭𝐭𝐲 𝐋𝐢𝐤𝐞 𝐀 𝐠𝐢𝐫𝐥 !</h1><br> <img width="720" height="488" alt="martin   juhoon" src="https://github.com/user-attachments/assets/7fa322ca-f036-4774-83e2-1775ab4bf6c7" />
+  
