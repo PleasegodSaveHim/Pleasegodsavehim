@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=600&color=08306B&center=true&vCenter=true&repeat=true&width=500&lines=He's+a+Killer..;Romantic+Lovers;There's+No+Other;He's+My+Lover.." alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=600&color=08306B&center=true&vCenter=true&repeat=true&width=500&lines=𝓗 𝑒+𝑖𝑠+𝑎+𝑘𝑖𝑙𝑙𝑒𝑟;𝓡 𝑜𝑚𝑎𝑛𝑡𝑖𝑐+𝓛 𝑜𝑣𝑒𝑟𝑠;𝓣 𝚑𝑒𝑟𝑒'𝑠+𝓝 𝑜+𝓞 𝑡𝚑𝑒𝑟;𝓗 𝑒'𝑠+𝓜 𝑦+𝓛 𝑜𝑣𝑒𝑟.." alt="Typing SVG" />
   </a>
 </p>
   <p align="center">
@@ -12,7 +12,3 @@
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31ngcvrqe4v3hts6gvbubqqezqka&cover_image=true&theme=spotify-embed&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=53b14f&bar_color_cover=false&mode=light">
   </a>
 </p>
-<p align="center">
-<img width="1920" height="281" alt="Divider Sticker – Divider – discover and share GIFs" src="https://github.com/user-attachments/assets/a2c1f9f7-ffb3-4545-afc7-a86e1f02ca80" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=9999999&color=08306B&vCenter=true&repeat=false&width=160&lines=YOUR+WORD" alt="YOUR WORD" />
