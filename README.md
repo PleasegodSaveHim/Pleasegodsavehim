@@ -13,9 +13,3 @@
   </a>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/BATTALION-01-08306B?style=for-the-badge&labelColor=041836" alt="Battalion Badge" />
-  <img src="https://img.shields.io/badge/STATUS-ACTIVE-08306B?style=for-the-badge&labelColor=041836" alt="Status Badge" />
-</p>
-
-
