@@ -14,3 +14,7 @@
 </p>
 <p align="center">
 <img width="1920" height="281" alt="Divider Sticker – Divider – discover and share GIFs" src="https://github.com/user-attachments/assets/a2c1f9f7-ffb3-4545-afc7-a86e1f02ca80" />
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=999999&color=08306B&center=true&vCenter=true&repeat=false&width=200&lines=𝗘𝗡𝗙𝗣" alt="ENFP" />
+</p>
