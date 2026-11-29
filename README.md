@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=600&color=08306B&center=true&vCenter=true&repeat=true&width=500&lines=He's+a+Killer..;Romantic+Lovers;There's+No+Other;He's+My+Lover.." alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=600&color=08306B&center=true&vCenter=true&repeat=true&width=750&lines=Every+now+and+then+I+fall+apart..;And+I+need+you+now+tonight;Holding+on+forever.." alt="Typing SVG" />
   </a>
 </p>
   <p align="center">
