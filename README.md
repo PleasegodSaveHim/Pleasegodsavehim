@@ -13,4 +13,4 @@
   </a>
 </p>
 
-![Yaoi](https://img.shields.io/badge/YAOI-08306B?style=for-the-badge)
+![Yaoi](https://img.shields.io/badge/𝗬𝗔𝗢𝗜-08306B?style=for-the-badge)
