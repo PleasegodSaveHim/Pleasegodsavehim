@@ -12,5 +12,5 @@
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31ngcvrqe4v3hts6gvbubqqezqka&cover_image=true&theme=spotify-embed&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=53b14f&bar_color_cover=false&mode=light">
   </a>
 </p>
-
-![Yaoi](https://img.shields.io/badge/𝗬𝗔𝗢𝗜-08306B?style=for-the-badge)
+<p align="center">
+<img width="1920" height="281" alt="Divider Sticker – Divider – discover and share GIFs" src="https://github.com/user-attachments/assets/a2c1f9f7-ffb3-4545-afc7-a86e1f02ca80" />
