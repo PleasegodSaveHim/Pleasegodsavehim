@@ -2,11 +2,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=600&color=9B111E&center=true&vCenter=true&repeat=true&width=720&lines=do+you+believe+on+the+love+from+the+first+sigh+%3F;Do+you+believe+on+Fate..%3F" alt="Royal Red Question" />
-  </a>
-  <br>
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1200&color=007A33&center=true&vCenter=true&repeat=true&width=780&lines=;i+believe+on+the+good+things..;That+Only+Come+To+Those+Who's+wait." alt="Royal Green Answer" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=600&color=000000&center=true&vCenter=true&repeat=true&width=700&lines=Once+i+Get+it;so+Addicted.;Got+me+Tripping;High+Over+You.;Once+You+Get+it;So+Addicted;Got+you+Tripping;High+Over+Me.;you+keep+me+from+crashing+down;stay+a+lil+longer;stay+a+lil+longer+with+me.." alt="Typing SVG" />
   </a>
 </p>
   <p align="center">
