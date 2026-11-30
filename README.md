@@ -2,11 +2,11 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=600&color=9B111E&center=true&vCenter=true&repeat=false&width=720&lines=do+you+believe+on+the+love+from+the+first+sigh+%3F;Do+you+believe+on+Fate..%3F" alt="Royal Red Question" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=600&color=9B111E&center=true&vCenter=true&repeat=true&width=720&lines=do+you+believe+on+the+love+from+the+first+sigh+%3F;Do+you+believe+on+Fate..%3F;%20;%20" alt="Royal Red Question" />
   </a>
   <br />
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=600&color=1E7145&center=true&vCenter=true&repeat=false&width=760&lines=%3B%3Bi+believe+on+the+good+things..;That+Only+Come+To+Those+Who's+wait." alt="Royal Green Answer" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=600&color=1E7145&center=true&vCenter=true&repeat=true&width=760&lines=%20;%20;i+believe+on+the+good+things..;That+Only+Come+To+Those+Who's+wait." alt="Royal Green Answer" />
   </a>
 </p>
   <p align="center">
