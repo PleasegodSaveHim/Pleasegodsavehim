@@ -17,3 +17,20 @@
   </a>
 </p>
 
+
+⠀
+<div align="center">
+
+$$
+\begin{array}{l}
+\color{#747474}{\text{[⸝⸝]}} \quad \color{#848484}{\textbf{cute ass vampyre}} \quad \text{\^,…,}\text{\^} \\[6pt]
+\hspace{4.5cm} \color{#b0b0b0}{\text{◡◡ .}} \ \color{#848484}{\textbf{he}} \ \color{#b0b0b0}{\textbf{⼃}} \ \text{they ....} \\[6pt]
+\hspace{2.8cm} \color{#b0b0b0}{\textbf{6teᥱn}} \ \text{◞} \quad \color{#848484}{\text{𐓣erᑯ}} \ \color{#b0b0b0}{\text{+}} \quad \color{#848484}{\underline{\textbf{Ms}}} \ \textbf{⼃} \ \color{#646464}{\textbf{Eng}} \ \textbf{⼃} \ \color{#b0b0b0}{\underline{\textbf{Zh}}} \\[6pt]
+\hspace{4.2cm} \color{#848484}{\text{´ε｀ ׄ: Chi𐓣esem'sia𐓣 ⸝⸝}} \\[18pt]
+\hspace{4.8cm} \color{#949494}{\text{蝠}} \ \text{all} \ \color{#646464}{\textbf{socials}} \ \text{: ⤵︎} \\[6pt]
+\hspace{6.2cm} \color{#b0b0b0}{\text{@. 1ᥣs᥎ᥒr}} \ \text{✚} \\[10pt]
+\hspace{1.8cm} \color{#747474}{\text{[⸝⸝]}} \quad \color{#646464}{\textbf{Craig tucker ki𐓣}} \hspace{2.2cm} \color{#747474}{\text{◡◡ .}} \ \color{#b0b0b0}{\underline{\textbf{Bᥲsіᥴ}}} \ \color{#646464}{\text{ძᥒі Crі𝗍erіᥲ}} \ \text{⸝⸝⸝}
+\end{array}
+$$
+
+</div>
